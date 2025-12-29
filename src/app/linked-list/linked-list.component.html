@@ -1,0 +1,33 @@
+<div class="container">
+  <h1>Linked List Operation</h1>
+
+  <div class="controls">
+    <input type="number" placeholder="Value" [(ngModel)]="value" />
+    <input type="number" placeholder="Position" [(ngModel)]="position" />
+
+    <div class="buttons">
+      <button (click)="insertBeginning()">Insert Beginning</button>
+      <button (click)="insertEnd()">Insert End</button>
+      <button (click)="insertAtPosition()">Insert At Position</button>
+
+      <button class="danger" (click)="deleteBeginning()">Delete Beginning</button>
+      <button class="danger" (click)="deleteEnd()">Delete End</button>
+      <button class="danger" (click)="deleteAtPosition()">Delete At Position</button>
+    </div>
+  </div>
+
+  <div class="visual">
+    @if (list.length === 0) {
+      <p class="empty">Linked List is Empty</p>
+    } @else {
+      @for (node of list; track $index; let i = $index) {
+        <div class="node">
+          {{ node.value }}
+          @if (i < list.length - 1) {
+            <span class="arrow">→</span>
+          }
+        </div>
+      }
+    }
+  </div>
+</div>

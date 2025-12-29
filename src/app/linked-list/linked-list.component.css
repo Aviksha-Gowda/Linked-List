@@ -1,0 +1,63 @@
+.container {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+.controls {
+  background: #f4f6f8;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+input {
+  padding: 8px;
+  width: 130px;
+  margin: 5px;
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+button {
+  padding: 10px 14px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #4caf50;
+  color: white;
+  font-weight: 500;
+}
+
+button.danger {
+  background: #e53935;
+}
+
+.visual {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.node {
+  background: #1976d2;
+  color: white;
+  padding: 14px;
+  border-radius: 10px;
+  margin: 6px;
+  font-weight: bold;
+}
+
+.arrow {
+  margin-left: 10px;
+  font-size: 22px;
+}
+
+.empty {
+  font-size: 18px;
+  color: #777;
+}
